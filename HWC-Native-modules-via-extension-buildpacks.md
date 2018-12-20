@@ -1,4 +1,3 @@
-# Create an extension buildpack to register and enable modules in Cloud Foundry apps.
 
 The steps to follow are:
 1) Zip up the native module DLL
@@ -18,7 +17,7 @@ dependencies:
   - windows2016
 ...
  ```
-6) Replace `supply.go` in your buildpack (`src/<buildpack-name>/supply/supply.go`) with the one in this gist. 
+6) Replace `supply.go` in your buildpack (`src/<buildpack-name>/supply/supply.go`) with the one below. 
 7) Replace each `panic` with the correct information
 8) Remove `BP_DEBUG` and `debugDumpFileTree` calls before committing
 9) Build and upload your buildpack as described in the [buildpack extension documentation](https://docs.pivotal.io/pivotalcf/2-3/buildpacks/hwc/extension-buildpack.html)
