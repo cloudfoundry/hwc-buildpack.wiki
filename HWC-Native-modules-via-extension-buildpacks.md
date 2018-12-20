@@ -1,5 +1,5 @@
 
-The steps to follow are:
+To create an extension buildpack, the steps to follow are:
 1) Zip up the native module DLL
 2) Calculate SHA256 of the zipfile by using a utility like `shasum`
 3) Upload the zipfile to publicly available URL. (The buildpack will need the URL to download your DLL)
